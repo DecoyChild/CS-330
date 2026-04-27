@@ -1,0 +1,16 @@
+﻿  MainCode.cpp
+  SceneManager.cpp
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(235,16): warning C4018: '<': signed/unsigned mismatch
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(530,31): warning C4305: '=': truncation from 'double' to 'float'
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(539,30): warning C4305: '=': truncation from 'double' to 'float'
+  ViewManager.cpp
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(138,12): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(139,12): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(144,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(145,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(148,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(149,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(304,29): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+N:\CS330Content\Projects\7-1_FinalProjectMilestones\Source\ViewManager.cpp(321,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  7-1_FinalProjectMilestones.vcxproj -> N:\CS330Content\Projects\7-1_FinalProjectMilestones\Debug\7-1_FinalProjectMilestones.exe
